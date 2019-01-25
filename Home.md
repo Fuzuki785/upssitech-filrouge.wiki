@@ -2,12 +2,12 @@ Bienvenue sur le wiki du programme d'indexation et de recherche de fichiers (gro
 
 Sommaire:
 
-* Installation du programme
-* Exéctution du programme
-  * Premier lancement
-  * Indexation
-  * Recherche
-  * Configuration
+* [Installation du programme](Installation)
+* [Exéctution du programme](Exécution)
+  * [Premier lancement](Exécution#premier-lancement)
+  * [Indexation](Exécution#indexation)
+  * [Recherche](Exécution#recherche)
+  * [Configuration](Exécution#configuration)
 
 ---
 
