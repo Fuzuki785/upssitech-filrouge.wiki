@@ -15,5 +15,5 @@ Crédits:
 
 * Module coeur: FRANCE Arthur
 * Module texte: ALBERTUS Ludivine, BOIREL Nicolas, FRANCE Arthur
-* Module image: FRANCE Arthur, OULED HADJ MESSAOUD Moufdi
+* Module image: FRANCE Arthur, OULAD HADJ MESSAOUD Moufdi
 * Module audio: BREARD Loïc
